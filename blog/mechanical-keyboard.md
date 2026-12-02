@@ -1,6 +1,9 @@
 ---
 title: I got a mechanical keyboard!
 date: 2026-07-30 17:00:00+02:00
+updateDate: 2026-11-26 22:00:00+01:00
+og:
+    image: /blog/mechanical-keyboard/keyboard.jpg
 ---
 
 I decided to buy a mechanical keyboard. This entire blog post was written using one. But let's first look at why I decided to get one in the first place.
@@ -13,7 +16,14 @@ So I did something risky, and basically tried to pry the spacebar out of the key
 
 ## The keyboard itself
 
-The keyboard is a Ziyoulang K96. (The brand has since renamed to Free Wolf, and as I can see based on the QC sticker on the back, it passed QC in March 2024.) It has red switches for all keys, which are arranged into a 100-key layout. Certain keycaps are colored dark gray or orange, and the rest are white. The keyboard comes with a physical on/off switch. It is wireless, so it can connect to an included USB receiver over 2.4 GHz, or via Bluetooth.
+> ℹ️ This section was amended on November 26, 2026, with the addition of a photo of the keyboard and a few extra details into the description.
+
+{% fig "The keyboard itself, own photo." %}
+
+![A keyboard with 100 off-white, orange, or dark gray keycaps, and an off-white chassis](/blog/mechanical-keyboard/keyboard.jpg)
+{% endfig %}
+
+The keyboard is a Ziyoulang K96. (The brand has since renamed to Free Wolf, and as I can see based on the QC sticker on the back, it passed QC in March 2024.) It has red switches for all keys, which are arranged into a 100-key layout. Certain keycaps are colored dark gray or orange, and the rest are off-white, and so is the chassis. It has four diodes to indicate the states of Num Lock, Caps Lock, Scroll Lock, and the low battery state. The keyboard comes with a physical on/off switch. It is wireless, so it can connect to an included USB receiver over 2.4 GHz, or via Bluetooth. The receiver has both a USB-A and a USB-C plug.
 
 The seller says that the keyboard had only been in use for 2 months before listing it. He was also kind enough to provide two AAA batteries that power it up.
 
