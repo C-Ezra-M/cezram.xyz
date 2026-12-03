@@ -5,7 +5,7 @@ import { IdAttributePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 import { outdent } from "outdent";
 import { minify } from "terser";
-import { figure, pokemonIcon, youtube } from "./shortcodes.js";
+import { figure, gitCommitHash, pokemonIcon, siteSize, youtube } from "./shortcodes.js";
 import { fmtDate, fmtFullDate, jsonParse, sortExp, toDateObject, yamlParse } from "./filters.js";
 
 export default function (eleventyConfig) {
@@ -73,4 +73,6 @@ export default function (eleventyConfig) {
 		slugify: eleventyConfig.getFilter('slugify')
 	})
 	eleventyConfig.addPairedShortcode("fig", figure)
+	eleventyConfig.addShortcode("gitCommitHash", gitCommitHash)
+	eleventyConfig.addShortcode("siteSize", siteSize)
 }

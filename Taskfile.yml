@@ -71,3 +71,17 @@ tasks:
     desc: Creates a package info file
     cmds:
       - node package-info.js > package-info.md
+  report:
+    desc: Prints a report to stdout
+    silent: true
+    env:
+      LC_ALL: en-US
+    cmds:
+      - echo "Size of the website:"
+      - find _site -print0 | wc -c --files0-from=- 2> /dev/null | numfmt --to=iec --format="%.2f" | tail -n 1
+  report-cache:
+    desc: Saves a report to a cache directory
+    env:
+      LC_ALL: en-US
+    cmds:
+      - ./report-cache.sh
