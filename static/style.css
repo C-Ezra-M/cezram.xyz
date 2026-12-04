@@ -30,12 +30,14 @@ html {
             linear-gradient(to bottom, transparent 50%, var(--primary) 95%),
             url(/tiling-light.png);
     }
+    image-rendering: pixelated;
 }
 
 body {
     margin: 0 auto;
     max-width: min(900px, 100%);
     overflow-wrap: break-word;
+    image-rendering: initial;
 }
 
 .notice {
