@@ -16,7 +16,7 @@ $.ready().then(async () => {
     })
     fetch("/splashes.txt")
         .then(async (resp) => {
-            $("#splash").innerText = getSplashList(await resp.text())[Math.floor(new Date().getUTCHours() / 8)]
+            $("#splash").innerText = getSplashList(await resp.text())[Math.floor(new Date().getUTCHours() / 4)]
         })
         .catch(reason => console.log(reason));
 })
