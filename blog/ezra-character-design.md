@@ -1,5 +1,6 @@
 ---
 title: Explaining Ezra's Character Design
+date: 2026-12-06 16:00:00+01:00
 ---
 
 It's nearly one year since I drew Ezra's current character design. It has gone through multiple minor changes since then, but most elements have remained the same.
@@ -52,4 +53,4 @@ I started the drawing for my new profile picture on October 17, 2026. Then, I co
 <img src="/blog/ezra-character-design/cezram-pfp-2026.png" alt="Ezra's profile picture from October 17, 2026">
 {% endfig %}
 
-With this design, I changed the way head hair is drawn, to make their style consistent with the rest of the body.
+With this design, I changed the way head hair is drawn, to make their style consistent with the rest of the body. I have not yet drawn the torso or the limbs.

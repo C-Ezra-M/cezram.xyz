@@ -22,6 +22,8 @@ I will be giving out [Fluxer Plutonium](https://fluxer.com/plutonium) for winnin
 
 The winner is guaranteed to get 1 year of Plutonium. The ones placing 2nd and 3rd get 1 month of Plutonium. How much more Plutonium I give out depends on how many contestants decide to sign up.
 
+"FLOW" doesn't stand for anything.
+
 ### Activity
 
 - If you skip three challenges in a row (either by excusing or not doing them), you are eliminated. The same happens if you don’t do two challenges in a row without excusing.
@@ -50,14 +52,13 @@ The first period of signups will last until a minimum of 30 contestants has been
 
 ## Extra info: Fluxer mobile app
 
-> 🆕 **Update (November 20, 2026)**
+> 🆕 **Update (December 1, 2026)**
 >
 > New information regarding the acquisition of the Fluxer app for both Android and iOS.
 
-Fluxer's mobile app is in beta as of November 20, 2026. Here's how to get it:
+Fluxer's mobile app is now **stable** on both Android and iOS. You can get it [on Google Play](https://play.google.com/store/apps/details?id=com.fluxer) and [on the App Store](https://apps.apple.com/us/app/fluxer-open-chat-voice/id6761338365).
 
-- **On Android**: A stable release is now [on Google Play](https://play.google.com/store/apps/details?id=com.fluxer). Also coming to F-Droid and Accrescent, with no ETA. See [the help page](https://fluxer.com/help/f-droid) for more information.
-- **On iOS**: [The app is **unavailable**](https://fluxer.com/help/ios-testflight) due to issues with TestFlight on Apple's side. The Fluxer team has submitted the app to the App Store. If you have the Fluxer beta from before said issue, you can still use it.
+It is also coming to F-Droid and Accrescent, with no ETA. See [the help page](https://fluxer.com/help/f-droid) for more information.
 
 ## Extra: Advertising template
 

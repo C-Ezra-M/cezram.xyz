@@ -19,7 +19,7 @@ I am one of the first 2,500 signatories to the initiative, and among Poland's fi
 
 To this end, I made a badge that you can put up on your website. I previously [shared it on Reddit](https://www.reddit.com/r/StopKillingGames/comments/1v1mivy/web_badge_for_stop_killing_the_internet/) on July 20, and I'll do so here as well.
 
-[![Stop Killing the Internet](/stop-killing-the-internet.png)](https://www.stopkillingtheinternet.com)
+<div class="pixelated"><a href="https://www.stopkillingtheinternet.com"><img src="/stop-killing-the-internet.png" alt="Stop Killing the Internet"></a></div>
 
 ```md
 [![Stop Killing the Internet](/stop-killing-the-internet.png)](https://www.stopkillingtheinternet.com)

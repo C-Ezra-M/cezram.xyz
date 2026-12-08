@@ -127,13 +127,46 @@ main::after{
     display: table;
     clear: both;
 }
+main {
+    container: main / inline-size;
+}
 
+@container main (width < 540px) {
+    table {
+        font-size: 0.8em;
+    }
+    td > img {
+        max-width: 100%;
+        width: 200%;
+        height: auto;
+    }
+}
 blockquote {
     border-left: 4px solid light-dark(var(--secondary), var(--primary));
     padding: 6px 10px;
     margin-left: 0;
     margin-right: 0;
     background-color: light-dark(var(--primary-muted), var(--secondary-muted));
+    & > :last-child {
+        margin-bottom: 0;
+    }
+}
+
+details {
+    border-left: 4px solid light-dark(var(--secondary), var(--primary));
+    padding: 6px 10px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 1em;
+    background-color: light-dark(var(--primary-muted), var(--secondary-muted));
+    > summary {
+        border-bottom: 2px solid light-dark(var(--secondary), var(--primary));
+        padding-bottom: 6px;
+        cursor: pointer;
+    }
+    &:open > summary {
+        margin-bottom: 6px;
+    }
     & > :last-child {
         margin-bottom: 0;
     }
@@ -172,6 +205,12 @@ table {
         > td, > th {
             border: 1px solid currentColor;
             padding: 2px;
+            & > :last-child {
+                margin-bottom: 0;
+            }
+            & > ul, ol {
+                padding-left: 1em;
+            }
         }
         > th {
             border-bottom: 3px solid light-dark(var(--secondary), var(--primary));
@@ -239,6 +278,7 @@ hr {
 
 .main-picture {
     width: 450px;
+    max-height: revert;
 }
 
 .scroll-container {

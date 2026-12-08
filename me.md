@@ -9,6 +9,8 @@ It is I, **C.Ezra.M**! You may also call me just **Ezra**. My pronouns are he/hi
 <img src="/ezra-with-castle-and-lamp.png" alt="Ezra in front of a castle and a lamppost" class="pixelated">
 {%-endfloat%}
 
+Born and raised in Poland.
+
 What do I like? Coding, conlangs, and Pokémon!
 
 ## Conlangs
