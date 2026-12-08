@@ -12,7 +12,11 @@ export async function pokemonRow(pkmn) {
     return `<tr><th>${nameCell}</th><td><img src="${img}" alt="${enName}"></td><td>${pkmn.etymology}</td><td>${pkmn.notes}</td></tr>`
 }
 
-export async function pokemonIcon(pkmn) {
+export function pokemonIcon(name, title) {
+    return `<img src="/blog/polish-pokemon-names/${slugify(name, { lower: true })}.png" alt="${name}" title="${title}" class="pixelated">`
+}
+
+export async function pokemonIconApi(pkmn) {
     const apiPkmn = await P.getPokemonByName(pkmn)
     const enName = (await P.getResource(apiPkmn.species.url)).names.find(e => e.language.name === "en").name;
     const img = apiPkmn.sprites.other['official-artwork'].front_default
