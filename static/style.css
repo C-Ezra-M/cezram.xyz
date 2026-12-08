@@ -10,7 +10,7 @@
     --primary-muted: #FFDD99;
     --secondary-muted: #4444BB;
     --tertiary-muted: #995577;
-    --font-content: 'RareZen', Arial, Helvetica, sans-serif;
+    --font-content: 'REM', 'Adwaita Sans', Arial, Helvetica, sans-serif;
     --font-monospace: 'RareZen Mono', Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace, serif;
 }
 
@@ -18,24 +18,26 @@ html {
     color-scheme: dark;
     padding: 0.5rem;
     font-family: var(--font-content);
-    font-stretch: condensed;
-    font-width: condensed;
+    font-size: 16px;
     background-image:
         linear-gradient(to bottom, transparent 50%, var(--secondary) 95%),
         url(/tiling-dark.png);
     min-height: 100%;
+    scrollbar-color: light-dark(var(--tertiary), var(--primary)) transparent;
     &:has(#mode-switcher:checked) {
         color-scheme: light;
         background-image:
             linear-gradient(to bottom, transparent 50%, var(--primary) 95%),
             url(/tiling-light.png);
     }
+    image-rendering: pixelated;
 }
 
 body {
     margin: 0 auto;
     max-width: min(900px, 100%);
     overflow-wrap: break-word;
+    image-rendering: initial;
 }
 
 .notice {
@@ -69,13 +71,11 @@ body {
 }
 
 .mode-switcher-btn {
-    background-color: light-dark(yellow, white);
-    height: 80px;
-    width: 50px;
-    display: inline-block;
-    right: 0;
-    position: absolute;
+    background-color: light-dark(var(--secondary), var(--primary));
+    color: light-dark(white, black);
+    padding: 0 0.5em;
     cursor: pointer;
+    user-select: none;
 }
 
 header {
@@ -91,7 +91,7 @@ header {
     border: 2px solid light-dark(var(--secondary), var(--primary));
     margin-bottom: 0.5rem;
     image-rendering: pixelated;
-    &:has(#mode-switcher:checked) {
+    :has(#mode-switcher:checked) & {
         background-image: 
             url(/header-icon-light.png),
             url(/header-bg-light.png)
@@ -127,13 +127,46 @@ main::after{
     display: table;
     clear: both;
 }
+main {
+    container: main / inline-size;
+}
 
+@container main (width < 540px) {
+    table {
+        font-size: 0.8em;
+    }
+    td > img {
+        max-width: 100%;
+        width: 200%;
+        height: auto;
+    }
+}
 blockquote {
     border-left: 4px solid light-dark(var(--secondary), var(--primary));
     padding: 6px 10px;
     margin-left: 0;
     margin-right: 0;
     background-color: light-dark(var(--primary-muted), var(--secondary-muted));
+    & > :last-child {
+        margin-bottom: 0;
+    }
+}
+
+details {
+    border-left: 4px solid light-dark(var(--secondary), var(--primary));
+    padding: 6px 10px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 1em;
+    background-color: light-dark(var(--primary-muted), var(--secondary-muted));
+    > summary {
+        border-bottom: 2px solid light-dark(var(--secondary), var(--primary));
+        padding-bottom: 6px;
+        cursor: pointer;
+    }
+    &:open > summary {
+        margin-bottom: 6px;
+    }
     & > :last-child {
         margin-bottom: 0;
     }
@@ -146,14 +179,19 @@ footer {
 
 code, kbd, samp, var {
     font-family: var(--font-monospace);
-    font-style: italic;
     color: light-dark(var(--tertiary), var(--primary));
-    font-stretch: normal;
 }
 
 pre {
     font-family: var(--font-monospace);
-    font-stretch: normal;
+    &[class] {
+        border-radius: 0;
+    }
+}
+
+code[class], pre[class] {
+    text-shadow: none;
+    font-family: var(--font-monospace);
 }
 
 .float {
@@ -167,6 +205,12 @@ table {
         > td, > th {
             border: 1px solid currentColor;
             padding: 2px;
+            & > :last-child {
+                margin-bottom: 0;
+            }
+            & > ul, ol {
+                padding-left: 1em;
+            }
         }
         > th {
             border-bottom: 3px solid light-dark(var(--secondary), var(--primary));
@@ -177,14 +221,9 @@ table {
     }
 }
 
-p > img {
+p > img, figure > img {
     max-width: 100%;
-}
-
-/* Override Prism styling */
-
-code[class*="language-"], pre[class*="language-"] {
-    font-family: var(--font-monospace);
+    max-height: 450px;
 }
 
 .page-info {
@@ -239,6 +278,7 @@ hr {
 
 .main-picture {
     width: 450px;
+    max-height: revert;
 }
 
 .scroll-container {
@@ -255,4 +295,27 @@ hr {
 
 p:empty {
     display: none;
+}
+
+.translucent{
+    background-color: light-dark(#eee, #111);
+    background-size: 16px 16px;
+    &:hover {
+        background-image: conic-gradient(from 0 at 50% 50%, transparent 0% 25%, #8888 25% 50%, transparent 50% 75%, #8888 75% 100%);
+    }
+}
+
+.splash {
+    position: absolute;
+    right: -4px;
+    bottom: -12px;
+    text-align: center;
+    color: yellow;
+    font-weight: bold;
+    font-size: 1.2em;
+    transform: rotate(-5deg);
+    image-rendering: initial;
+    text-shadow: -2px -2px 0 black, 2px 2px 0 black;
+    /* -webkit-text-stroke: 3px black; 
+    paint-order: stroke fill; */
 }

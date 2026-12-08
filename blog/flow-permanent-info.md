@@ -19,6 +19,8 @@ I will be giving out Fluxer Plutonium for winning. This is my first camp with re
 
 The winner is guaranteed to get 1 year of Plutonium. The ones placing 2nd and 3rd get 1 month of Plutonium. How much more Plutonium I give out depends on how many contestants decide to sign up.
 
+"FLOW" doesn't stand for anything.
+
 ### Activity
 
 - If you skip three challenges in a row (either by excusing or not doing them), you are eliminated. The same happens if you don’t do two challenges in a row without excusing.
@@ -44,7 +46,6 @@ The first period of signups will last until a minimum of 30 contestants has been
 
 ## Extra info: Fluxer mobile app
 
-Fluxer's mobile app is currently in beta. Here's how to get it:
+Fluxer's mobile app is now **stable** on both Android and iOS. You can get it [on Google Play](https://play.google.com/store/apps/details?id=com.fluxer) and [on the App Store](https://apps.apple.com/us/app/fluxer-open-chat-voice/id6761338365).
 
-- **On Android**: Go to https://github.com/fluxerapp/flutter_client/releases and download the APK. APKs with `betafcm` are suitable for most users. I use one with `betaoss` and set up notifications with Sunup, though you can use any UnifiedPush provider: https://unifiedpush.org/users/distributors.
-- **On iOS**: The app is only available via TestFlight, and there are limited slots.
+It is also coming to F-Droid and Accrescent, with no ETA. See [the help page](https://fluxer.com/help/f-droid) for more information.

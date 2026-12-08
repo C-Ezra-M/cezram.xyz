@@ -20,7 +20,11 @@
     <meta property="og:url" content="{{ url }}">
     <meta property="og:sitename" content="cezram.xyz">
     <meta property="og:locale" content="{{ lang | default: "en" }}">
+    {%- if isArt -%}
+    <meta property="og:image" content="{{ path | default: og.image | default: "/favicon.png" }}">
+    {%- else -%}
     <meta property="og:image" content="{{ og.image | default: "/favicon.png" }}">
+    {%- endif -%}
     <link rel="stylesheet" href="/style.css" media="screen">
     <link rel="stylesheet" href="/font.css">
     <title>{{ title }} | C.Ezra.M</title>
@@ -30,8 +34,9 @@
 <body>
     <header>
         <a id="header-link" href="/"></a>
-        <label for="mode-switcher" class="mode-switcher-btn"></label>
-        <input id="mode-switcher" type="checkbox">
+        <!--<label for="mode-switcher" class="mode-switcher-btn"></label>
+        <input id="mode-switcher" type="checkbox">-->
+        <div class="splash" id="splash"><noscript>missingno</noscript></div>
     </header>
     <noscript>
         <div class="no-js notice">JavaScript support is disabled - <a href="/no-js">Learn what it means</a></div>
@@ -44,6 +49,8 @@
             <li><a href="/me">About me</a></li>
             <li><a href="/microblog">Microblog</a></li>
             <li><a href="https://cezram.atabook.org/">Guestbook</a></li>
+            <li><a href="/colophon">Colophon</a></li>
+            <li><label for="mode-switcher" class="mode-switcher-btn">Change Mode</label><input id="mode-switcher" type="checkbox"></li>
         </ul>
     </nav>
     <main>
@@ -86,7 +93,7 @@
         {{ content }}
     </main>
     <footer>
-        © 2026 C.Ezra.M
+        © 2026 C.Ezra.M · <a href="https://github.com/C-Ezra-M/cezram.xyz">Source code</a>
     </footer>
 </body>
 </html>

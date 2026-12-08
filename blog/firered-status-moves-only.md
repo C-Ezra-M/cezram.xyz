@@ -1,11 +1,14 @@
 ---
 title: Can You Beat Pokémon FireRed with Status Moves Only?
 date: 2026-06-21 02:02:00+02:00
+desc: I challenged myself to beat a Spanish copy of *Pokémon FireRed* while only using status moves.
 ---
 
-> ℹ️ **CONTINUOUS UPDATES**
+I challenged myself to beat a Spanish copy of *Pokémon FireRed* while only using status moves.
+
+> 🌱 **LIVE POST**
 >
-> This post will be updated as the challenge continues.
+> This post will receive updates as the challenge continues.
 
 ## Ground Rules
 
@@ -40,7 +43,7 @@ You have to continue like this until level 7, when Bulbasaur learns Leech Seed. 
 
 Leech Seed is probably your only tool to get through Viridian Forest. Switch a lot between Bulbasaur and Caterpie to waste less PP. Caterpie will eventually evolve into Metapod, and you'd want it to stay as a Metapod when you get to Brock.
 
-Brock is really easy. All you have to do is use Leech Seed on both of his Pokémon and wait. Onix may have Rock Tomb, but the Generation III AI is coded to treat Rock Tomb as a move stricly for speed control. Meaning that Onix will never use Rock Tomb on a slower Pokémon unless that results in a KO. Metapod will know Harden, so do use that.
+Brock is really easy. All you have to do is use Leech Seed on both of his Pokémon and wait. Onix may have Rock Tomb, but the Generation III AI is coded to treat Rock Tomb as a move strictly for speed control. Meaning that Onix will never use Rock Tomb on a slower Pokémon unless that results in a KO. Metapod will know Harden, so do use that.
 
 ## Before defeating Misty
 
