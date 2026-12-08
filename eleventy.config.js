@@ -74,6 +74,4 @@ export default function (eleventyConfig) {
 		slugify: eleventyConfig.getFilter('slugify')
 	})
 	eleventyConfig.addPairedShortcode("fig", figure)
-	eleventyConfig.addShortcode("gitCommitHash", gitCommitHash)
-	eleventyConfig.addShortcode("siteSize", siteSize)
 }

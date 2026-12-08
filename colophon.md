@@ -19,5 +19,5 @@ The main body font is [REM](https://github.com/octaviopardo/REM), while the font
 
 ## Build information
 
-- Git commit hash: {% gitCommitHash -%}
-- Site size: {% siteSize -%}
+- Git commit hash: {% include "./.cache/hash" -%}
+- Site size: {% include "./.cache/size" -%}
