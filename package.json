@@ -23,6 +23,7 @@
     "outdent": "^0.8.0",
     "pokedex-promise-v2": "^4.2.3",
     "prismjs": "^1.30.0",
+    "slugify": "^1.6.9",
     "terser": "^5.46.1"
   }
 }

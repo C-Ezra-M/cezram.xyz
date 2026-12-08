@@ -1,5 +1,5 @@
 import Pokedex from 'pokedex-promise-v2';
-import { readFileSync } from 'node:fs'
+import slugify from 'slugify'
 const P = new Pokedex();
 
 export async function pokemonRow(pkmn) {
@@ -30,12 +30,4 @@ export function youtube(id) {
 
 export function figure(content, caption) {
     return `<figure>${content}<figcaption>${caption}</figcaption></figure>`
-}
-
-export function gitCommitHash() {
-    return readFileSync(".cache/hash")
-}
-
-export function siteSize() {
-    return readFileSync(".cache/size")
 }
