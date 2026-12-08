@@ -5,7 +5,7 @@ import { IdAttributePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 import { outdent } from "outdent";
 import { minify } from "terser";
-import { figure, gitCommitHash, pokemonIconApi, pokemonIcon, siteSize, youtube } from "./shortcodes.js";
+import { figure, pokemonIconApi, pokemonIcon, youtube } from "./shortcodes.js";
 import { fmtDate, fmtFullDate, jsonParse, sortExp, toDateObject, yamlParse } from "./filters.js";
 
 export default function (eleventyConfig) {
