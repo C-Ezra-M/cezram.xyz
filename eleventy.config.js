@@ -57,8 +57,11 @@ export default function (eleventyConfig) {
 		}
 	});
 	eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
-		if(data.draft && (process.env.ELEVENTY_RUN_MODE === "build" || process.env.EXCLUDE_DRAFTS)) {
-			return false;
+		if(data.draft) {
+			if (process.env.ELEVENTY_RUN_MODE === "build" || process.env.EXCLUDE_DRAFTS) {
+				return false;
+			}
+			return `> ✏️ **DRAFT** - This content is absent from the build.\n${content}`
 		}
 	});
 	eleventyConfig.addPlugin(syntaxHighlight);
